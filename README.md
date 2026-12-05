@@ -15,7 +15,7 @@
 
 ### 技能
 
-C（熟练）· C++ · Java · Python　|　Make / CMake / vcpkg　|　GDB / perf / Git　|　Linux
+C（熟练）· C++  · Python　|　Make / CMake / vcpkg　|　GDB / perf / Git　|　Linux
 
 ### 联系方式
 
